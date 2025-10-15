@@ -1,0 +1,194 @@
+$date
+	Mon Oct 13 16:13:47 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module reset_compare_metastable_tb $end
+$var wire 8 ! q_sync [7:0] $end
+$var wire 8 " q_async_assert [7:0] $end
+$var wire 8 # q_async [7:0] $end
+$var reg 1 $ clk $end
+$var reg 8 % d [7:0] $end
+$var reg 1 & rstn $end
+$scope module u_async $end
+$var wire 1 $ clk $end
+$var wire 8 ' d [7:0] $end
+$var wire 1 & rstn $end
+$var reg 8 ( q [7:0] $end
+$upscope $end
+$scope module u_async_assert $end
+$var wire 1 $ clk $end
+$var wire 8 ) d [7:0] $end
+$var wire 1 & rstn $end
+$var reg 8 * q [7:0] $end
+$upscope $end
+$scope module u_sync $end
+$var wire 1 $ clk $end
+$var wire 8 + d [7:0] $end
+$var wire 1 & rstn $end
+$var reg 8 , q [7:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx ,
+b0 +
+b0 *
+b0 )
+b0 (
+b0 '
+0&
+b0 %
+0$
+b0 #
+b0 "
+bx !
+$end
+#5000
+b0 !
+b0 ,
+1$
+#10000
+0$
+#12000
+b10100101 %
+b10100101 '
+b10100101 )
+b10100101 +
+1&
+#15000
+b10100101 #
+b10100101 (
+b10100101 "
+b10100101 *
+b10100101 !
+b10100101 ,
+1$
+#20000
+0$
+#22000
+b1011010 %
+b1011010 '
+b1011010 )
+b1011010 +
+#25000
+b1011010 "
+b1011010 *
+b1011010 #
+b1011010 (
+b1011010 !
+b1011010 ,
+1$
+#30000
+0$
+#32000
+b11111111 %
+b11111111 '
+b11111111 )
+b11111111 +
+#35000
+b11111111 #
+b11111111 (
+b11111111 "
+b11111111 *
+b11111111 !
+b11111111 ,
+1$
+#40000
+0$
+#45000
+1$
+#46000
+b0 #
+b0 (
+b0 "
+b0 *
+0&
+#48000
+1&
+#50000
+0$
+#55000
+b11111111 "
+b11111111 *
+b11111111 #
+b11111111 (
+1$
+#60000
+0$
+#64000
+b0 #
+b0 (
+b0 "
+b0 *
+0&
+#65000
+b0 !
+b0 ,
+1$
+#67000
+1&
+#70000
+0$
+#75000
+b11111111 #
+b11111111 (
+b11111111 "
+b11111111 *
+b11111111 !
+b11111111 ,
+1$
+#77000
+b10001 %
+b10001 '
+b10001 )
+b10001 +
+#80000
+0$
+#85000
+b10001 "
+b10001 *
+b10001 #
+b10001 (
+b10001 !
+b10001 ,
+1$
+#87000
+b100010 %
+b100010 '
+b100010 )
+b100010 +
+#90000
+0$
+#95000
+b100010 #
+b100010 (
+b100010 "
+b100010 *
+b100010 !
+b100010 ,
+1$
+#97000
+b110011 %
+b110011 '
+b110011 )
+b110011 +
+#100000
+0$
+#105000
+b110011 "
+b110011 *
+b110011 #
+b110011 (
+b110011 !
+b110011 ,
+1$
+#107000
